@@ -39,10 +39,9 @@ El sitio no necesita compilación: publica el contenido completo de esta carpeta
 
 ### GitHub Pages
 
-1. Crea o selecciona un repositorio para el sitio.
-2. Copia estos archivos a la raíz del repositorio.
-3. En GitHub, abre **Settings → Pages** y publica desde la rama principal y la carpeta raíz.
-4. Abre la URL que entrega GitHub Pages.
+El sitio está publicado en [GitHub Pages](https://kessillox.github.io/cloud-practitioner-study/) desde el repositorio [Kessillox/cloud-practitioner-study](https://github.com/Kessillox/cloud-practitioner-study).
+
+El flujo `.github/workflows/deploy-pages.yml` publica la carpeta raíz automáticamente cada vez que se actualiza `main`. No requiere una fase de compilación.
 
 ### AWS S3 + CloudFront
 
