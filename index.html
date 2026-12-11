@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101714">
+  <meta name="description" content="Plataforma de estudio y práctica para AWS Cloud Practitioner.">
+  <title>Cloud Practitioner | ReCoders</title>
+  <link rel="icon" href="./assets/logoReCoders.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="./" aria-label="ReCoders inicio">
+        <img src="./assets/logoReCoders.png" alt="ReCoders">
+        <span><b>ReCoders</b><small>ACADEMY · 2026</small></span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <button class="nav-item active" data-view="dashboard"><span>⌂</span> Mi estudio</button>
+        <button class="nav-item" data-view="topics"><span>▤</span> Temas</button>
+        <button class="nav-item" data-view="practice"><span>↗</span> Test aleatorio</button>
+        <button class="nav-item" data-view="history"><span>◷</span> Historial</button>
+      </nav>
+      <div class="side-note"><span class="live-dot"></span> Tu avance se guarda en este navegador</div>
+      <div class="side-footer">Preparación AWS Cloud Practitioner<br><b>Felipe Kessi Bustos</b></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menu-toggle" aria-label="Abrir menú">☰</button>
+        <div><span class="eyebrow">RECODERS® 2026</span><h1 id="page-title">Mi estudio</h1></div>
+        <button class="button button-primary top-cta" data-action="start-test">Iniciar test <span>→</span></button>
+      </header>
+      <section class="view active" id="view-dashboard">
+        <div class="hero">
+          <div class="hero-copy"><span class="pill"><i></i> RUTA DE CERTIFICACIÓN</span><h2>Aprende. Practica.<br><em>Avanza.</em></h2><p>Prepara tu certificación Cloud Practitioner con preguntas del material de estudio y seguimiento de tu progreso.</p><button class="button button-light" data-action="start-test">Comenzar práctica <span>→</span></button></div>
+          <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="cloud-mark">☁</div><div class="hero-caption">AWS<br><b>CLOUD PRACTITIONER</b></div><div class="hero-number">01</div></div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-label">BANCO DISPONIBLE</span><strong id="stat-total">—</strong><small>preguntas únicas</small></article>
+          <article class="stat-card"><span class="stat-label">RESPONDIDAS</span><strong id="stat-answered">0</strong><small>preguntas practicadas</small></article>
+          <article class="stat-card"><span class="stat-label">PRECISIÓN</span><strong id="stat-accuracy">0%</strong><small>respuestas correctas</small></article>
+          <article class="stat-card stat-accent"><span class="stat-label">TESTS COMPLETADOS</span><strong id="stat-streak">0</strong><small>tests completados</small></article>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">CONTINÚA TU PREPARACIÓN</span><h2>Elige cómo estudiar</h2></div></div>
+        <div class="action-grid">
+          <button class="action-card" data-view="topics"><span class="action-icon green">▤</span><span><b>Repasar por tema</b><small>Estudia una categoría a la vez</small></span><span class="arrow">↗</span></button>
+          <button class="action-card" data-action="start-test"><span class="action-icon dark">⤨</span><span><b>Test aleatorio</b><small>Mezcla preguntas del banco</small></span><span class="arrow">↗</span></button>
+        </div>
+        <div class="section-heading topic-heading"><div><span class="eyebrow">MAPA DE CONTENIDOS</span><h2>Temas de estudio</h2></div><button class="text-button" data-view="topics">Ver todos →</button></div>
+        <div class="topic-grid" id="dashboard-topics"></div>
+        <p class="source-note" id="source-note"></p>
+      </section>
+      <section class="view" id="view-topics"><div class="section-heading"><div><span class="eyebrow">BANCO DE PREGUNTAS</span><h2>Estudia por tema</h2><p class="muted">Abre una categoría para repasar sus preguntas.</p></div></div><div class="topic-grid" id="all-topics"></div><div id="topic-study" class="topic-study"></div></section>
+      <section class="view" id="view-practice"><div class="section-heading"><div><span class="eyebrow">PRÁCTICA PERSONALIZADA</span><h2>Configura tu test</h2><p class="muted">Elige un tema y la cantidad de preguntas. El orden será aleatorio.</p></div></div><div class="config-card"><label>Tema<select id="filter-topic"><option value="all">Todos los temas</option></select></label><label>Número de preguntas<select id="question-count"><option value="10">10 preguntas</option><option value="20">20 preguntas</option><option value="30">30 preguntas</option><option value="all">Todas disponibles</option></select></label><div class="config-help" id="available-count"></div><button class="button button-primary" id="begin-test">Generar test <span>→</span></button></div><div id="quiz-area"></div></section>
+      <section class="view" id="view-history"><div class="section-heading"><div><span class="eyebrow">TU ACTIVIDAD</span><h2>Historial de estudio</h2><p class="muted">Tests completados y respuestas registradas en este navegador.</p></div><button class="button button-outline" id="clear-progress">Borrar mi avance</button></div><h3 class="history-subtitle">Tests completados</h3><div id="history-list" class="history-list"></div><h3 class="history-subtitle">Respuestas recientes</h3><div id="response-list" class="history-list"></div></section>
+      <footer>ReCoders® 2026 <span>·</span> Autoría: Felipe Kessi Bustos <span>·</span> El avance se conserva en este dispositivo.</footer>
+    </main>
+  </div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
