@@ -52,11 +52,27 @@
         <p class="source-note" id="source-note"></p>
       </section>
       <section class="view" id="view-topics"><div class="section-heading"><div><span class="eyebrow">BANCO DE PREGUNTAS</span><h2>Estudia por tema</h2><p class="muted">Abre una categoría para repasar sus preguntas.</p></div></div><div class="topic-grid" id="all-topics"></div><div id="topic-study" class="topic-study"></div></section>
-      <section class="view" id="view-practice"><div class="section-heading"><div><span class="eyebrow">PRÁCTICA PERSONALIZADA</span><h2>Configura tu test</h2><p class="muted">Elige un tema y la cantidad de preguntas. El orden será aleatorio.</p></div></div><div class="config-card"><label>Tema<select id="filter-topic"><option value="all">Todos los temas</option></select></label><label>Número de preguntas<select id="question-count"><option value="10">10 preguntas</option><option value="20">20 preguntas</option><option value="30">30 preguntas</option><option value="all">Todas disponibles</option></select></label><div class="config-help" id="available-count"></div><button class="button button-primary" id="begin-test">Generar test <span>→</span></button></div><div id="quiz-area"></div></section>
-      <section class="view" id="view-history"><div class="section-heading"><div><span class="eyebrow">TU ACTIVIDAD</span><h2>Historial de estudio</h2><p class="muted">Tests completados y respuestas registradas en este navegador.</p></div><button class="button button-outline" id="clear-progress">Borrar mi avance</button></div><h3 class="history-subtitle">Tests completados</h3><div id="history-list" class="history-list"></div><h3 class="history-subtitle">Respuestas recientes</h3><div id="response-list" class="history-list"></div></section>
+      <section class="view" id="view-practice">
+        <div class="section-heading"><div><span class="eyebrow">PRÁCTICA PERSONALIZADA</span><h2>Configura tu test</h2><p class="muted">Elige un tema y la cantidad de preguntas. El orden será aleatorio.</p></div></div>
+        <div id="practice-config">
+          <div class="exam-intro">
+            <div><span class="eyebrow">SIMULACRO CLF-C02</span><h3>65 preguntas · 90 minutos</h3><p>Practica con cuenta regresiva y revisa tus respuestas al finalizar.</p></div>
+            <button class="button button-primary" id="start-exam" disabled>Iniciar simulacro <span>→</span></button>
+          </div>
+          <div class="config-card">
+            <label>Tema<select id="filter-topic"><option value="all">Todos los temas</option></select></label>
+            <label>Número de preguntas<select id="question-count"><option value="10">10 preguntas</option><option value="20">20 preguntas</option><option value="30">30 preguntas</option><option value="65">65 preguntas</option><option value="all">Todas disponibles</option></select></label>
+            <div class="config-help" id="available-count"></div>
+            <button class="button button-primary" id="begin-test">Generar test <span>→</span></button>
+          </div>
+        </div>
+        <div id="quiz-area"></div>
+      </section>
+      <section class="view" id="view-history"><div class="section-heading"><div><span class="eyebrow">TU ACTIVIDAD</span><h2>Historial de estudio</h2><p class="muted">Tests completados y respuestas registradas en este navegador.</p></div><button class="button button-outline" id="clear-progress">Borrar mi avance</button></div><h3 class="history-subtitle">Tests completados</h3><div id="history-list" class="history-list"></div><div id="exam-review"></div><h3 class="history-subtitle">Respuestas recientes</h3><div id="response-list" class="history-list"></div></section>
       <footer>ReCoders® 2026 <span>·</span> Autoría: Felipe Kessi Bustos <span>·</span> El avance se conserva en este dispositivo.</footer>
     </main>
   </div>
+  <script src="./exam.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

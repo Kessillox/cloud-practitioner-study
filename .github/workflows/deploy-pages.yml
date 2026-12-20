@@ -21,7 +21,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
       - name: Validate question bank
-        run: node tests/validate-bank.mjs
+        run: |
+          node tests/validate-bank.mjs
+          node tests/exam-core.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

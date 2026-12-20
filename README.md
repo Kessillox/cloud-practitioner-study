@@ -20,13 +20,17 @@ Las preguntas añadidas siguen el formato de respuesta única y múltiple de la 
 ## Funciones
 
 - Repaso por tema con respuestas y explicaciones para las preguntas añadidas.
-- Tests aleatorios de 10, 20, 30 o todas las preguntas disponibles, con filtro por categoría.
+- Tests guiados aleatorios de 10, 20, 30, 65 o todas las preguntas disponibles, con filtro por categoría y cronómetro de tiempo transcurrido.
+- Simulacro de 65 preguntas de todos los temas con cuenta regresiva de 90 minutos. Permite navegar, marcar preguntas y revisar las respuestas al finalizar.
+- El simulacro se guarda en este navegador. El plazo continúa al salir o recargar y el intento se cierra al vencer el tiempo. Las preguntas sin responder cuentan como incorrectas.
+- El puntaje mostrado es un porcentaje de práctica. No reproduce el puntaje escalado de AWS.
 - Historial, precisión y avance guardados en `localStorage`.
 
 El historial permanece en el navegador y dispositivo donde se usa el sitio. Si se borran sus datos, se pierde el avance.
 
 ## Fuentes de estudio
 
+- [AWS Certified Cloud Practitioner · formato y duración](https://aws.amazon.com/es/certification/certified-cloud-practitioner/)
 - [Guía oficial CLF-C02](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html)
 - [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html)
 - [AWS Web Application Firewall](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)
@@ -39,6 +43,7 @@ El sitio no necesita compilación. Para probar la estructura del banco se requie
 
 ```sh
 node tests/validate-bank.mjs
+node tests/exam-core.mjs
 python3 -m http.server 8000
 ```
 
